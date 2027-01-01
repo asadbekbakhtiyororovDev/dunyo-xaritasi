@@ -75,6 +75,7 @@ func _ready() -> void:
 	add_child(cam)
 	cam.position = Vector2(300, -150)
 	_build_ui()
+	DirAccess.remove_absolute("user://booting") # ilova muvaffaqiyatli ochildi
 	for c in countries:
 		if c.iso == keep:
 			select(c)
