@@ -13,6 +13,7 @@ permissions:
 
 concurrency:
   group: data
+  cancel-in-progress: true
 
 jobs:
   collect:

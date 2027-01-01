@@ -91,7 +91,7 @@ def portwatch():
     where = f"date >= DATE '{since}'"
     result = {"countries": {}, "chokepoints": []}
     stats = [{"statisticType": "sum", "onStatisticField": f, "outStatisticFieldName": f + "_sum"} for f in ("import", "export")]
-    rows = arcgis_all("Daily_Trade_Data", {"where": where, "groupByFieldsForStatistics": "ISO3,date",
+    rows = arcgis_all("Daily_Ports_Data", {"where": where, "groupByFieldsForStatistics": "ISO3,date",
                                            "outStatistics": json.dumps(stats), "orderByFields": "ISO3,date"})
     for r in rows:
         r = {k.lower(): v for k, v in r.items()}
