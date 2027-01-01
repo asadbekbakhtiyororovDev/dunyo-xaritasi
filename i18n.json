@@ -1,0 +1,468 @@
+{
+"langs": [
+"uz",
+"en",
+"ru",
+"zh",
+"ko",
+"es"
+],
+"names": [
+"O'zbekcha",
+"English",
+"Русский",
+"中文",
+"한국어",
+"Español"
+],
+"t": {
+"pick": [
+"Davlatni tanlang",
+"Select a country",
+"Выберите страну",
+"请选择国家",
+"국가를 선택하세요",
+"Seleccione un país"
+],
+"search": [
+"Davlat qidirish",
+"Search country",
+"Поиск страны",
+"搜索国家",
+"국가 검색",
+"Buscar país"
+],
+"budget": [
+"Byudjet",
+"Budget",
+"Бюджет",
+"预算",
+"예산",
+"Presupuesto"
+],
+"export": [
+"Eksport",
+"Exports",
+"Экспорт",
+"出口",
+"수출",
+"Exportación"
+],
+"import": [
+"Import",
+"Imports",
+"Импорт",
+"进口",
+"수입",
+"Importación"
+],
+"debt": [
+"Qarz",
+"Debt",
+"Долг",
+"债务",
+"부채",
+"Deuda"
+],
+"rivals": [
+"Raqobat",
+"Rivals",
+"Соперники",
+"竞争",
+"경쟁",
+"Rivales"
+],
+"relations": [
+"Munosabat",
+"Relations",
+"Отношения",
+"关系",
+"관계",
+"Relaciones"
+],
+"loading": [
+"Yuklanmoqda...",
+"Loading...",
+"Загрузка...",
+"加载中…",
+"불러오는 중...",
+"Cargando..."
+],
+"nodata": [
+"Ma'lumot olinmadi. Internetni tekshiring yoki bu davlat bo'yicha ma'lumot yo'q.",
+"No data received. Check your connection; there may be no data for this country.",
+"Данные не получены. Проверьте интернет; возможно, данных по стране нет.",
+"未获取到数据。请检查网络，或该国暂无数据。",
+"데이터를 받지 못했습니다. 인터넷을 확인하세요. 해당 국가의 데이터가 없을 수도 있습니다.",
+"No se recibieron datos. Revise la conexión; puede que no haya datos de este país."
+],
+"na": [
+"ma'lumot yo'q",
+"no data",
+"нет данных",
+"无数据",
+"데이터 없음",
+"sin datos"
+],
+"yearly": [
+"Yillik ko'rsatkichlar",
+"Annual figures",
+"Годовые показатели",
+"年度指标",
+"연간 지표",
+"Cifras anuales"
+],
+"sources": [
+"Daromad manbalari (daromaddan %)",
+"Revenue sources (% of revenue)",
+"Источники доходов (% доходов)",
+"收入来源（占收入%）",
+"수입원 (수입 대비 %)",
+"Fuentes de ingresos (% de ingresos)"
+],
+"spending": [
+"Nimaga sarflangan (xarajatdan %)",
+"Spending (% of expense)",
+"Расходы (% расходов)",
+"支出用途（占支出%）",
+"지출 항목 (지출 대비 %)",
+"Gasto (% del gasto)"
+],
+"gdp": [
+"YaIM",
+"GDP",
+"ВВП",
+"GDP",
+"GDP",
+"PIB"
+],
+"revenue": [
+"Daromad (grantsiz)",
+"Revenue (excl. grants)",
+"Доходы (без грантов)",
+"收入（不含赠款）",
+"수입 (보조금 제외)",
+"Ingresos (sin donaciones)"
+],
+"taxes": [
+"  shundan soliqlar",
+"  of which taxes",
+"  в т.ч. налоги",
+"  其中税收",
+"  그중 조세",
+"  de ellos, impuestos"
+],
+"expense": [
+"Xarajat",
+"Expense",
+"Расходы",
+"支出",
+"지출",
+"Gasto"
+],
+"gdebt": [
+"Markaziy hukumat qarzi",
+"Central government debt",
+"Долг центрального правительства",
+"中央政府债务",
+"중앙정부 부채",
+"Deuda del gobierno central"
+],
+"t_income": [
+"Daromad va foyda solig'i",
+"Income and profit taxes",
+"Налоги на доходы и прибыль",
+"所得与利润税",
+"소득·이윤세",
+"Impuestos sobre renta y beneficios"
+],
+"t_goods": [
+"Tovar va xizmat soliqlari",
+"Taxes on goods and services",
+"Налоги на товары и услуги",
+"货物与服务税",
+"재화·서비스세",
+"Impuestos sobre bienes y servicios"
+],
+"t_trade": [
+"Savdo bojlari",
+"Trade taxes",
+"Налоги на торговлю",
+"贸易税",
+"무역세",
+"Impuestos al comercio"
+],
+"s_wage": [
+"Ish haqi",
+"Wages",
+"Зарплаты",
+"雇员薪酬",
+"인건비",
+"Salarios"
+],
+"s_goods": [
+"Tovar va xizmatlar",
+"Goods and services",
+"Товары и услуги",
+"货物与服务",
+"재화·서비스",
+"Bienes y servicios"
+],
+"s_transfer": [
+"Subsidiya va transfertlar",
+"Subsidies and transfers",
+"Субсидии и трансферты",
+"补贴与转移支付",
+"보조금·이전지출",
+"Subsidios y transferencias"
+],
+"s_interest": [
+"Qarz foizlari",
+"Interest payments",
+"Проценты по долгу",
+"利息支出",
+"이자 지급",
+"Intereses"
+],
+"of_gdp": [
+"YaIMning %.1f%%",
+"%.1f%% of GDP",
+"%.1f%% ВВП",
+"占GDP %.1f%%",
+"GDP의 %.1f%%",
+"%.1f%% del PIB"
+],
+"src_wb": [
+"Manba: Jahon banki (WDI). Markaziy hukumat bo'yicha.",
+"Source: World Bank (WDI). Central government.",
+"Источник: Всемирный банк (WDI). Центральное правительство.",
+"来源：世界银行（WDI），中央政府口径。",
+"출처: 세계은행(WDI). 중앙정부 기준.",
+"Fuente: Banco Mundial (WDI). Gobierno central."
+],
+"source": [
+"Manba",
+"Source",
+"Источник",
+"来源",
+"출처",
+"Fuente"
+],
+"ct_fail": [
+"Comtrade javob bermadi. Birozdan keyin qayta urining.",
+"Comtrade did not respond. Try again shortly.",
+"Comtrade не отвечает. Повторите позже.",
+"Comtrade 无响应，请稍后重试。",
+"Comtrade가 응답하지 않습니다. 잠시 후 다시 시도하세요.",
+"Comtrade no respondió. Inténtelo más tarde."
+],
+"ct_none": [
+"Bu davlat uchun savdo ma'lumoti topilmadi.",
+"No trade data for this country.",
+"Нет данных о торговле этой страны.",
+"未找到该国贸易数据。",
+"이 국가의 무역 데이터가 없습니다.",
+"No hay datos comerciales de este país."
+],
+"total": [
+"Jami",
+"Total",
+"Всего",
+"合计",
+"합계",
+"Total"
+],
+"area": [
+"Hudud kodi %d",
+"Area code %d",
+"Код территории %d",
+"地区代码 %d",
+"지역 코드 %d",
+"Código de zona %d"
+],
+"limit": [
+"Diqqat: bepul limit sabab ro'yxat to'liq emas.",
+"Note: the list is incomplete due to the free limit.",
+"Внимание: список неполный из-за бесплатного лимита.",
+"注意：受免费额度限制，列表不完整。",
+"주의: 무료 한도로 목록이 불완전합니다.",
+"Aviso: lista incompleta por el límite gratuito."
+],
+"partners": [
+"asosiy sheriklar",
+"main partners",
+"основные партнёры",
+"主要伙伴",
+"주요 교역국",
+"principales socios"
+],
+"products": [
+"Asosiy mahsulotlar",
+"Main products",
+"Основные товары",
+"主要产品",
+"주요 품목",
+"Principales productos"
+],
+"tap": [
+"bosing",
+"tap",
+"нажмите",
+"点击",
+"누르세요",
+"toque"
+],
+"sold_to": [
+"kimga sotiladi",
+"who buys it",
+"кому продаётся",
+"销往何处",
+"수출 대상국",
+"a quién se vende"
+],
+"bought_from": [
+"kimdan olinadi",
+"bought from whom",
+"у кого покупается",
+"从何处进口",
+"수입 상대국",
+"a quién se compra"
+],
+"debt_none": [
+"Kreditorlar bo'yicha ma'lumot yo'q. Jahon banki buni faqat past va o'rta daromadli davlatlar uchun e'lon qiladi. Internet uzilgan bo'lishi ham mumkin.",
+"No creditor data. The World Bank publishes it only for low- and middle-income countries. Your connection may also be down.",
+"Нет данных о кредиторах. Всемирный банк публикует их только по странам с низким и средним доходом. Возможно, нет интернета.",
+"无债权人数据。世界银行仅公布中低收入国家的数据；也可能是网络中断。",
+"채권자 데이터가 없습니다. 세계은행은 저·중소득국만 공개합니다. 인터넷 연결 문제일 수도 있습니다.",
+"Sin datos de acreedores. El Banco Mundial solo los publica para países de ingreso bajo y medio. También puede fallar la conexión."
+],
+"debt_head": [
+"Tashqi davlat qarzi (davlat va davlat kafolatlagan)",
+"External public debt (public and publicly guaranteed)",
+"Внешний долг (государственный и гарантированный государством)",
+"公共及公共担保外债",
+"대외 공공채무 (공공 및 공공보증)",
+"Deuda externa pública y con garantía pública"
+],
+"owed": [
+"Kimdan qarz",
+"Creditors",
+"Кредиторы",
+"债权方",
+"채권자",
+"Acreedores"
+],
+"no_rival": [
+"Raqobatni hisoblash uchun ma'lumot olinmadi.",
+"Not enough data to compute rivals.",
+"Недостаточно данных для расчёта соперников.",
+"数据不足，无法计算竞争对手。",
+"경쟁국을 계산할 데이터가 없습니다.",
+"Datos insuficientes para calcular rivales."
+],
+"rank": [
+"O'rni: %d-chi, %s",
+"Rank: %d, %s",
+"Место: %d, %s",
+"排名：第%d位，%s",
+"순위: %d위, %s",
+"Puesto: %d, %s"
+],
+"leader": [
+"Yetakchi",
+"Leader",
+"Лидер",
+"领先者",
+"선두",
+"Líder"
+],
+"ahead": [
+"Bir pog'ona oldinda",
+"One step ahead",
+"На ступень выше",
+"前一位",
+"바로 앞",
+"Un puesto por delante"
+],
+"overlap": [
+"Eng ko'p kesishadigan raqobatchilar",
+"Most overlapping competitors",
+"Главные конкуренты по пересечению",
+"重合度最高的竞争对手",
+"가장 많이 겹치는 경쟁국",
+"Competidores con mayor coincidencia"
+],
+"rival_note": [
+"Bu rasmiy baho emas: asosiy 4 eksport mahsuloti bo'yicha hisob. Ma'lumot topshirmagan davlatlar kirmaydi.",
+"Not an official ranking: computed from the top 4 export products. Countries that have not reported are excluded.",
+"Это не официальный рейтинг: расчёт по 4 главным товарам экспорта. Страны без отчётности не учтены.",
+"非官方排名：按前4类出口产品计算，未报送数据的国家不计入。",
+"공식 순위가 아닙니다. 상위 4개 수출 품목으로 계산했으며 미보고 국가는 제외됩니다.",
+"No es una clasificación oficial: se calcula con los 4 principales productos. Se excluyen países sin datos."
+],
+"legend": [
+"Xaritada: [color=#ff6b6b]qizil[/color] nizo, [color=#5fd38d]yashil[/color] hamkor",
+"On the map: [color=#ff6b6b]red[/color] dispute, [color=#5fd38d]green[/color] partner",
+"На карте: [color=#ff6b6b]красный[/color] спор, [color=#5fd38d]зелёный[/color] партнёр",
+"地图：[color=#ff6b6b]红色[/color]为争端，[color=#5fd38d]绿色[/color]为伙伴",
+"지도: [color=#ff6b6b]빨강[/color] 분쟁, [color=#5fd38d]초록[/color] 협력",
+"En el mapa: [color=#ff6b6b]rojo[/color] disputa, [color=#5fd38d]verde[/color] socio"
+],
+"tensions": [
+"ZIDDIYATLAR",
+"DISPUTES",
+"КОНФЛИКТЫ",
+"争端",
+"분쟁",
+"DISPUTAS"
+],
+"coop": [
+"HAMKORLIK",
+"COOPERATION",
+"СОТРУДНИЧЕСТВО",
+"合作",
+"협력",
+"COOPERACIÓN"
+],
+"reason": [
+"Sabab",
+"Reason",
+"Причина",
+"原因",
+"원인",
+"Motivo"
+],
+"no_tension": [
+"Bu davlat uchun ziddiyat hali kiritilmagan. Bu ziddiyat yo'q degani emas.",
+"No dispute has been entered for this country yet. That does not mean there is none.",
+"Для этой страны конфликты пока не внесены. Это не значит, что их нет.",
+"尚未录入该国争端，并不代表没有争端。",
+"이 국가의 분쟁은 아직 입력되지 않았습니다. 분쟁이 없다는 뜻은 아닙니다.",
+"Aún no se han registrado disputas. No significa que no las haya."
+],
+"no_bloc": [
+"Ro'yxatdagi tashkilotlarga a'zo emas.",
+"Not a member of the listed organisations.",
+"Не входит в перечисленные организации.",
+"不是所列组织的成员。",
+"목록의 기구에 가입되어 있지 않습니다.",
+"No pertenece a las organizaciones listadas."
+],
+"site": [
+"Rasmiy sayt",
+"Official site",
+"Официальный сайт",
+"官方网站",
+"공식 사이트",
+"Sitio oficial"
+],
+"checked": [
+"Tekshirilgan sana",
+"Last checked",
+"Дата проверки",
+"核对日期",
+"확인 날짜",
+"Revisado"
+]
+}
+}
