@@ -463,6 +463,94 @@
 "核对日期",
 "확인 날짜",
 "Revisado"
+],
+"sea": [
+"Dengiz",
+"Sea trade",
+"Море",
+"海运",
+"해운",
+"Marítimo"
+],
+"fx": [
+"Kurs",
+"FX rates",
+"Курсы",
+"汇率",
+"환율",
+"Divisas"
+],
+"collected": [
+"Ma'lumot yig'ilgan",
+"Data collected",
+"Данные собраны",
+"数据采集日期",
+"데이터 수집일",
+"Datos recopilados"
+],
+"pct_gdp": [
+"YaIMga nisbatan %",
+"% of GDP",
+"% ВВП",
+"占GDP %",
+"GDP 대비 %",
+"% del PIB"
+],
+"sea_daily": [
+"Kunlik dengiz savdosi, tonna (30 kunlik o'rtacha va o'zgarish)",
+"Daily seaborne trade, tonnes (30-day average and change)",
+"Морская торговля в день, тонн (среднее за 30 дней и изменение)",
+"日均海运贸易量，吨（30日均值与变化）",
+"일일 해상 교역량, 톤 (30일 평균 및 변화)",
+"Comercio marítimo diario, toneladas (media de 30 días y variación)"
+],
+"sea_land": [
+"Bu davlat bo'yicha port ma'lumoti yo'q (masalan, dengizga chiqishi yo'q).",
+"No port data for this country (for example, it is landlocked).",
+"Нет данных о портах (например, нет выхода к морю).",
+"该国无港口数据（例如内陆国家）。",
+"항만 데이터가 없습니다 (예: 내륙국).",
+"Sin datos portuarios (por ejemplo, país sin litoral)."
+],
+"choke": [
+"Muhim bo'g'ozlar: kuniga kema, o'zgarish",
+"Key chokepoints: ships per day, change",
+"Ключевые проливы: судов в день, изменение",
+"关键航道：日均船舶数与变化",
+"주요 해협: 일일 선박 수, 변화",
+"Pasos clave: buques por día, variación"
+],
+"sea_note": [
+"Sun'iy yo'ldosh asosidagi baho, bir necha kun kechikadi.",
+"Satellite-based estimates, delayed by several days.",
+"Оценки по спутниковым данным, с задержкой в несколько дней.",
+"基于卫星数据的估算，滞后数天。",
+"위성 기반 추정치이며 며칠 지연됩니다.",
+"Estimaciones satelitales con varios días de retraso."
+],
+"sea_none": [
+"Dengiz ma'lumoti hali yig'ilmagan yoki baza ochiq emas.",
+"Sea data is not collected yet or the database is not public.",
+"Морские данные ещё не собраны или база закрыта.",
+"海运数据尚未采集或数据库未公开。",
+"해운 데이터가 아직 없거나 저장소가 비공개입니다.",
+"Aún no hay datos marítimos o la base no es pública."
+],
+"fx_head": [
+"Rasmiy kurs (kunlik)",
+"Official rate (daily)",
+"Официальный курс (ежедневно)",
+"官方汇率（每日）",
+"공식 환율 (일일)",
+"Tipo oficial (diario)"
+],
+"fx_none": [
+"Kurslarni olib bo'lmadi.",
+"Could not load rates.",
+"Не удалось загрузить курсы.",
+"无法获取汇率。",
+"환율을 불러올 수 없습니다.",
+"No se pudieron cargar las divisas."
 ]
 }
 }

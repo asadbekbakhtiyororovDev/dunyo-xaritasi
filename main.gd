@@ -2,6 +2,9 @@ extends Node2D
 
 const HS = preload("res://hs.gd")
 const S := 8.0 # 1 gradus = 8 piksel
+const Charts = preload("res://charts.gd")
+const DATA := "https://raw.githubusercontent.com/asadbekbakhtiyororovDev/dunyo-xaritasi/data/"
+const FX := "https://cbu.uz/uz/arkhiv-kursov-valyut/json/"
 const WB := "https://api.worldbank.org/v2/"
 const CT := "https://comtradeapi.un.org/public/v1/preview/C/A/HS?"
 const YEARS := [2025, 2024, 2023]
@@ -37,6 +40,9 @@ var ticket := 0 # eski so'rov javoblarini tashlab yuborish uchun
 var cam: Camera2D
 var title: Label
 var out: RichTextLabel
+var chart: Control
+var stamp := "" # baza yig'ilgan sana
+var dots: Array = [] # dengiz bo'g'ozlari: [joy, matn]
 var touches := {}
 var press := Vector2.ZERO
 var moved := false
@@ -75,6 +81,7 @@ func _ready() -> void:
 	add_child(cam)
 	cam.position = Vector2(300, -150)
 	_build_ui()
+	load_stamp()
 	DirAccess.remove_absolute("user://booting") # ilova muvaffaqiyatli ochildi
 	for c in countries:
 		if c.iso == keep:
@@ -153,7 +160,7 @@ func _build_ui() -> void:
 	var row := HFlowContainer.new()
 	box.add_child(row)
 	var group := ButtonGroup.new()
-	for b in [["budget", show_budget], ["export", show_trade.bind("X")], ["import", show_trade.bind("M")], ["debt", show_debt], ["rivals", show_rivals], ["relations", show_relations]]:
+	for b in [["budget", show_budget], ["export", show_trade.bind("X")], ["import", show_trade.bind("M")], ["debt", show_debt], ["rivals", show_rivals], ["relations", show_relations], ["sea", show_sea], ["fx", show_fx]]:
 		var btn := Button.new()
 		btn.text = L(b[0])
 		btn.toggle_mode = true
@@ -163,6 +170,9 @@ func _build_ui() -> void:
 		row.add_child(btn)
 		buttons[b[0]] = btn
 	box.add_child(HSeparator.new())
+	chart = Charts.new()
+	chart.hide()
+	box.add_child(chart)
 	out = RichTextLabel.new()
 	out.bbcode_enabled = true
 	out.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -225,6 +235,10 @@ func _draw() -> void:
 			var line: PackedVector2Array = p[0].duplicate()
 			line.append(line[0])
 			draw_polyline(line, Color.WHITE, w * 2.5, true)
+	for d in dots:
+		var pulse := 1.0 + 0.25 * sin(t * 3.0)
+		draw_circle(d[0], 6.0 * pulse / cam.zoom.x, Color("4cc9f0"), false, 1.5 / cam.zoom.x, true)
+		draw_string(ThemeDB.fallback_font, d[0] + Vector2(9, 4) / cam.zoom.x, d[1], HORIZONTAL_ALIGNMENT_LEFT, -1, maxi(1, int(13 / cam.zoom.x)), Color("4cc9f0"))
 	var color := Color.WHITE
 	for a in arrows:
 		var pts: PackedVector2Array = a[0]
@@ -239,7 +253,7 @@ func _draw() -> void:
 
 func _process(delta: float) -> void:
 	t += delta
-	if not arrows.is_empty():
+	if not arrows.is_empty() or not dots.is_empty():
 		queue_redraw()
 
 func set_arrows(partners: Array, total: float) -> void:
@@ -315,29 +329,48 @@ func pick(at: Vector2) -> void:
 		select(c)
 
 # ---------- Ma'lumot olish ----------
-func fetch(url: String) -> Variant:
-	var path := "user://%s.json" % url.md5_text()
-	if FileAccess.file_exists(path) and Time.get_unix_time_from_system() - FileAccess.get_modified_time(path) < 7 * 86400:
-		return JSON.parse_string(FileAccess.get_file_as_string(path))
+func request(url: String, timeout := 30.0) -> String:
 	var http := HTTPRequest.new()
-	http.timeout = 30
+	http.timeout = timeout
 	add_child(http)
 	var result: Array = [0, 0, [], PackedByteArray()]
 	if http.request(url) == OK:
 		result = await http.request_completed
 	http.queue_free()
 	if result[0] != HTTPRequest.RESULT_SUCCESS or result[1] != 200:
-		return null
-	var text: String = result[3].get_string_from_utf8()
-	var data: Variant = JSON.parse_string(text)
+		return ""
+	return result[3].get_string_from_utf8()
+
+# Tartib: qurilma keshi, GitHub'dagi baza, jonli manba, eski kesh (internetsiz)
+func fetch(url: String, base := "") -> Variant:
+	var key := url.md5_text()
+	var path := "user://%s.json" % key
+	if FileAccess.file_exists(path) and Time.get_unix_time_from_system() - FileAccess.get_modified_time(path) < 86400:
+		return JSON.parse_string(FileAccess.get_file_as_string(path))
+	var text := await request(base if base != "" else DATA + key + ".json", 8.0)
+	if text == "" and base == "":
+		text = await request(url)
+	var data: Variant = JSON.parse_string(text) if text != "" else null
 	if data != null:
 		var file := FileAccess.open(path, FileAccess.WRITE)
 		if file:
 			file.store_string(text)
+	elif FileAccess.file_exists(path):
+		data = JSON.parse_string(FileAccess.get_file_as_string(path))
 	return data
+
+func load_stamp() -> void:
+	var meta: Variant = await fetch(DATA + "meta.json", DATA + "meta.json")
+	if meta is Dictionary:
+		stamp = str(meta.get("collected", ""))
+
+func stamp_text() -> String:
+	return "\n%s: %s" % [L("collected"), stamp] if stamp != "" else ""
 
 func start(loading := true) -> int:
 	ticket += 1
+	chart.clear()
+	dots.clear()
 	arrows.clear()
 	marks.clear()
 	queue_redraw()
@@ -361,9 +394,14 @@ func show_budget() -> void:
 	if not (data is Array) or data.size() < 2 or data[1] == null:
 		out.text = L("nodata")
 		return
+	var series := {}
 	var last := {} # kod -> [yil, qiymat]
 	for r in data[1]:
 		var code: String = r.indicator.id
+		if r.value != null:
+			if not series.has(code):
+				series[code] = []
+			series[code].push_front([int(r.date), float(r.value)])
 		if r.value != null and (not last.has(code) or int(r.date) > last[code][0]):
 			last[code] = [int(r.date), float(r.value)]
 	var gdp: Array = last.get("NY.GDP.MKTP.CD", [0, 0.0])
@@ -384,7 +422,14 @@ func show_budget() -> void:
 				text += "%s: %s%s (%d)\n" % [label, L("of_gdp") % v, usd, year]
 			else:
 				text += "%s: %.1f%% (%d)\n" % [label, v, year]
-	out.text = text + "\n" + L("src_wb")
+	for code in series:
+		series[code].sort_custom(func(a, b): return a[0] < b[0])
+	chart.show_lines(L("pct_gdp"), [[L("revenue"), Color("5fd38d"), series.get("GC.REV.XGRT.GD.ZS", [])],
+		[L("expense"), Color("ffffff"), series.get("GC.XPN.TOTL.GD.ZS", [])],
+		[L("debt"), Color("ff6b6b"), series.get("GC.DOD.TOTL.GD.ZS", [])]])
+	if not chart.visible:
+		chart.show_lines(L("gdp"), [[L("gdp"), Color.WHITE, series.get("NY.GDP.MKTP.CD", [])]])
+	out.text = text + "\n" + L("src_wb") + stamp_text()
 
 # Comtrade: eng so'nggi mavjud yil. [yil, qatorlar] yoki []
 func comtrade(query: String, mine: int) -> Array:
@@ -443,7 +488,11 @@ func show_trade(direction: String) -> void:
 	text += "\n[b]%s, %d[/b] (%s)\n" % [L("products"), goods[0], L("tap")]
 	for r in rows.slice(0, 10):
 		text += "[url=%s]%s[/url]: %s\n" % [r.cmdCode, HS.title(str(r.cmdCode), lang), money(r.primaryValue)]
-	out.text = text + "\n%s: UN Comtrade" % L("source")
+	var bars: Array = []
+	for r in rows.slice(0, 6):
+		bars.append([HS.title(str(r.cmdCode), lang), float(r.primaryValue), money(r.primaryValue)])
+	chart.show_bars(L("products"), bars)
+	out.text = text + "\n%s: UN Comtrade" % L("source") + stamp_text()
 
 func show_product(code: String) -> void:
 	var mine := start()
@@ -600,3 +649,65 @@ func show_relations() -> void:
 		friends = "\n%s\n" % L("no_bloc")
 	out.text = "%s\n\n[b]%s[/b]%s\n[b]%s[/b]%s\n%s: %s" % [L("legend"), L("tensions"), text, L("coop"), friends, L("checked"), rel.checked]
 	queue_redraw()
+
+# ---------- Dengiz savdosi (IMF PortWatch) ----------
+func week_average(days: Array, column: int, back: int) -> float:
+	var part := days.slice(maxi(0, days.size() - 30 * (back + 1)), maxi(0, days.size() - 30 * back))
+	var total := 0.0
+	for d in part:
+		total += float(d[column])
+	return total / maxi(part.size(), 1)
+
+func change(now: float, before: float) -> String:
+	return "%+.0f%%" % (100.0 * (now - before) / before) if before > 0 else "-"
+
+func show_sea() -> void:
+	if selected.is_empty():
+		return
+	var mine := start()
+	var data: Variant = await fetch(DATA + "portwatch.json", DATA + "portwatch.json")
+	if mine != ticket:
+		return
+	if not data is Dictionary:
+		out.text = L("sea_none")
+		return
+	var text := ""
+	var days: Array = data.countries.get(selected.iso, [])
+	if days.is_empty():
+		text += L("sea_land") + "\n"
+	else:
+		var lines: Array = []
+		for item in [[L("import"), Color("ff6b6b"), 1], [L("export"), Color("5fd38d"), 2]]:
+			var points: Array = []
+			for d in days:
+				points.append([d[0], float(d[item[2]])])
+			lines.append([item[0], item[1], points])
+			var now := week_average(days, item[2], 0)
+			text += "%s: %.0f t, %s\n" % [item[0], now, change(now, week_average(days, item[2], 1))]
+		chart.show_lines(L("sea_daily"), lines)
+		text = "[b]%s[/b] (%s)\n%s" % [L("sea_daily"), days[-1][0], text]
+	text += "\n[b]%s[/b]\n" % L("choke")
+	for c in data.chokepoints:
+		var now := week_average(c.days, 1, 0)
+		text += "%s: %.0f, %s (%s)\n" % [c.name, now, change(now, week_average(c.days, 1, 1)), c.days[-1][0]]
+		if c.get("lon") != null and c.get("lat") != null:
+			dots.append([proj(c.lon, c.lat), "%s %.0f" % [c.name, now]])
+	out.text = text + "\n" + L("sea_note") + "\n%s: IMF PortWatch" % L("source")
+	queue_redraw()
+
+# ---------- Valyuta kurslari (O'zbekiston Markaziy banki) ----------
+func show_fx() -> void:
+	var mine := start()
+	var data: Variant = await fetch(FX, FX)
+	if mine != ticket:
+		return
+	if not data is Array:
+		out.text = L("fx_none")
+		return
+	var text := "[b]%s[/b]\n" % L("fx_head")
+	var wanted := ["USD", "EUR", "RUB", "CNY", "KRW", "GBP", "JPY", "KZT", "TRY", "CHF"]
+	for code in wanted:
+		for r in data:
+			if r.Ccy == code:
+				text += "%s %s = %s so'm (%s), %s\n" % [r.get("Nominal", "1"), code, r.Rate, r.Diff, r.Date]
+	out.text = text + "\n%s: cbu.uz" % L("source")
