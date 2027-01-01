@@ -1,0 +1,658 @@
+{
+ "checked": "2027-01-01",
+ "blocs": [
+  {
+   "name": {
+    "uz": "NATO",
+    "en": "NATO",
+    "ru": "НАТО",
+    "zh": "北约",
+    "ko": "NATO",
+    "es": "OTAN"
+   },
+   "kind": {
+    "uz": "Harbiy",
+    "en": "Military",
+    "ru": "Военный",
+    "zh": "军事",
+    "ko": "군사",
+    "es": "Militar"
+   },
+   "why": {
+    "uz": "Kollektiv mudofaa: bittasiga hujum hammasiga hujum hisoblanadi.",
+    "en": "Collective defence: an attack on one is an attack on all.",
+    "ru": "Коллективная оборона: нападение на одного — нападение на всех.",
+    "zh": "集体防御：攻击一国即视为攻击全体。",
+    "ko": "집단방위: 한 회원국에 대한 공격은 전체에 대한 공격.",
+    "es": "Defensa colectiva: un ataque a uno es un ataque a todos."
+   },
+   "url": "https://www.nato.int",
+   "m": [
+    "ALB",
+    "BEL",
+    "BGR",
+    "CAN",
+    "HRV",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "ISL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MNE",
+    "NLD",
+    "MKD",
+    "NOR",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE",
+    "TUR",
+    "GBR",
+    "USA"
+   ]
+  },
+  {
+   "name": {
+    "uz": "Yevropa Ittifoqi",
+    "en": "European Union",
+    "ru": "Европейский союз",
+    "zh": "欧盟",
+    "ko": "유럽연합",
+    "es": "Unión Europea"
+   },
+   "kind": {
+    "uz": "Iqtisodiy, siyosiy",
+    "en": "Economic, political",
+    "ru": "Экономический, политический",
+    "zh": "经济、政治",
+    "ko": "경제·정치",
+    "es": "Económico y político"
+   },
+   "why": {
+    "uz": "Yagona bozor va umumiy qonunchilik.",
+    "en": "Single market and common law.",
+    "ru": "Единый рынок и общее право.",
+    "zh": "单一市场与共同法律。",
+    "ko": "단일시장과 공동 법규.",
+    "es": "Mercado único y legislación común."
+   },
+   "url": "https://european-union.europa.eu",
+   "m": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "HRV",
+    "CYP",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MLT",
+    "NLD",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE"
+   ],
+   "id": "EU"
+  },
+  {
+   "name": {
+    "uz": "Yevrosiyo iqtisodiy ittifoqi",
+    "en": "Eurasian Economic Union",
+    "ru": "ЕАЭС",
+    "zh": "欧亚经济联盟",
+    "ko": "유라시아경제연합",
+    "es": "Unión Económica Euroasiática"
+   },
+   "kind": {
+    "uz": "Iqtisodiy",
+    "en": "Economic",
+    "ru": "Экономический",
+    "zh": "经济",
+    "ko": "경제",
+    "es": "Económico"
+   },
+   "why": {
+    "uz": "Umumiy bozor va bojxona hududi.",
+    "en": "Common market and customs territory.",
+    "ru": "Общий рынок и таможенная территория.",
+    "zh": "共同市场与关税区。",
+    "ko": "공동시장과 관세영역.",
+    "es": "Mercado común y territorio aduanero."
+   },
+   "url": "https://eaeunion.org",
+   "m": [
+    "ARM",
+    "BLR",
+    "KAZ",
+    "KGZ",
+    "RUS"
+   ]
+  },
+  {
+   "name": {
+    "uz": "KXSHT",
+    "en": "CSTO",
+    "ru": "ОДКБ",
+    "zh": "集安组织",
+    "ko": "CSTO",
+    "es": "OTSC"
+   },
+   "kind": {
+    "uz": "Harbiy",
+    "en": "Military",
+    "ru": "Военный",
+    "zh": "军事",
+    "ko": "군사",
+    "es": "Militar"
+   },
+   "why": {
+    "uz": "Kollektiv xavfsizlik shartnomasi. Armaniston ishtirokini muzlatgan.",
+    "en": "Collective security treaty. Armenia has frozen its participation.",
+    "ru": "Договор о коллективной безопасности. Армения заморозила участие.",
+    "zh": "集体安全条约。亚美尼亚已冻结参与。",
+    "ko": "집단안보조약. 아르메니아는 참여를 동결.",
+    "es": "Tratado de seguridad colectiva. Armenia congeló su participación."
+   },
+   "url": "https://odkb-csto.org",
+   "m": [
+    "BLR",
+    "KAZ",
+    "KGZ",
+    "RUS",
+    "TJK"
+   ]
+  },
+  {
+   "name": {
+    "uz": "SHHT",
+    "en": "SCO",
+    "ru": "ШОС",
+    "zh": "上合组织",
+    "ko": "SCO",
+    "es": "OCS"
+   },
+   "kind": {
+    "uz": "Xavfsizlik, iqtisodiy",
+    "en": "Security, economic",
+    "ru": "Безопасность, экономика",
+    "zh": "安全、经济",
+    "ko": "안보·경제",
+    "es": "Seguridad y economía"
+   },
+   "why": {
+    "uz": "Mintaqaviy xavfsizlik va iqtisodiy hamkorlik.",
+    "en": "Regional security and economic cooperation.",
+    "ru": "Региональная безопасность и экономическое сотрудничество.",
+    "zh": "地区安全与经济合作。",
+    "ko": "지역 안보와 경제 협력.",
+    "es": "Seguridad regional y cooperación económica."
+   },
+   "url": "https://eng.sectsco.org",
+   "m": [
+    "BLR",
+    "CHN",
+    "IND",
+    "IRN",
+    "KAZ",
+    "KGZ",
+    "PAK",
+    "RUS",
+    "TJK",
+    "UZB"
+   ]
+  },
+  {
+   "name": {
+    "uz": "BRICS",
+    "en": "BRICS",
+    "ru": "БРИКС",
+    "zh": "金砖国家",
+    "ko": "BRICS",
+    "es": "BRICS"
+   },
+   "kind": {
+    "uz": "Iqtisodiy, siyosiy",
+    "en": "Economic, political",
+    "ru": "Экономический, политический",
+    "zh": "经济、政治",
+    "ko": "경제·정치",
+    "es": "Económico y político"
+   },
+   "why": {
+    "uz": "Rivojlanayotgan davlatlar forumi. Saudiya maqomi manbalarda turlicha.",
+    "en": "Forum of emerging economies. Sources differ on Saudi Arabia's status.",
+    "ru": "Форум развивающихся стран. Статус Саудовской Аравии в источниках различается.",
+    "zh": "新兴经济体论坛。各方对沙特身份说法不一。",
+    "ko": "신흥국 협의체. 사우디의 지위는 자료마다 다름.",
+    "es": "Foro de economías emergentes. Las fuentes difieren sobre Arabia Saudí."
+   },
+   "url": "https://brics.br/en/about-the-brics",
+   "m": [
+    "BRA",
+    "RUS",
+    "IND",
+    "CHN",
+    "ZAF",
+    "EGY",
+    "ETH",
+    "IRN",
+    "SAU",
+    "ARE",
+    "IDN"
+   ]
+  },
+  {
+   "name": {
+    "uz": "ASEAN",
+    "en": "ASEAN",
+    "ru": "АСЕАН",
+    "zh": "东盟",
+    "ko": "아세안",
+    "es": "ASEAN"
+   },
+   "kind": {
+    "uz": "Iqtisodiy, siyosiy",
+    "en": "Economic, political",
+    "ru": "Экономический, политический",
+    "zh": "经济、政治",
+    "ko": "경제·정치",
+    "es": "Económico y político"
+   },
+   "why": {
+    "uz": "Janubi-Sharqiy Osiyo hamkorligi.",
+    "en": "Southeast Asian cooperation.",
+    "ru": "Сотрудничество Юго-Восточной Азии.",
+    "zh": "东南亚合作。",
+    "ko": "동남아시아 협력.",
+    "es": "Cooperación del Sudeste Asiático."
+   },
+   "url": "https://asean.org",
+   "m": [
+    "BRN",
+    "KHM",
+    "IDN",
+    "LAO",
+    "MYS",
+    "MMR",
+    "PHL",
+    "SGP",
+    "THA",
+    "VNM",
+    "TLS"
+   ]
+  },
+  {
+   "name": {
+    "uz": "Turkiy davlatlar tashkiloti",
+    "en": "Organization of Turkic States",
+    "ru": "Организация тюркских государств",
+    "zh": "突厥国家组织",
+    "ko": "튀르크국가기구",
+    "es": "Organización de Estados Túrquicos"
+   },
+   "kind": {
+    "uz": "Iqtisodiy, madaniy",
+    "en": "Economic, cultural",
+    "ru": "Экономический, культурный",
+    "zh": "经济、文化",
+    "ko": "경제·문화",
+    "es": "Económico y cultural"
+   },
+   "why": {
+    "uz": "Turkiy tilli davlatlar hamkorligi.",
+    "en": "Cooperation of Turkic-speaking states.",
+    "ru": "Сотрудничество тюркоязычных государств.",
+    "zh": "突厥语国家合作。",
+    "ko": "튀르크어권 국가 협력.",
+    "es": "Cooperación de Estados de lengua túrquica."
+   },
+   "url": "https://www.turkicstates.org",
+   "m": [
+    "AZE",
+    "KAZ",
+    "KGZ",
+    "TUR",
+    "UZB"
+   ]
+  },
+  {
+   "name": {
+    "uz": "OPEC",
+    "en": "OPEC",
+    "ru": "ОПЕК",
+    "zh": "欧佩克",
+    "ko": "OPEC",
+    "es": "OPEP"
+   },
+   "kind": {
+    "uz": "Iqtisodiy (neft)",
+    "en": "Economic (oil)",
+    "ru": "Экономический (нефть)",
+    "zh": "经济（石油）",
+    "ko": "경제(석유)",
+    "es": "Económico (petróleo)"
+   },
+   "why": {
+    "uz": "Neft siyosatini muvofiqlashtirish.",
+    "en": "Coordination of oil policy.",
+    "ru": "Координация нефтяной политики.",
+    "zh": "协调石油政策。",
+    "ko": "석유정책 조율.",
+    "es": "Coordinación de la política petrolera."
+   },
+   "url": "https://www.opec.org",
+   "m": [
+    "DZA",
+    "COG",
+    "GNQ",
+    "GAB",
+    "IRN",
+    "IRQ",
+    "KWT",
+    "LBY",
+    "NGA",
+    "SAU",
+    "VEN"
+   ]
+  }
+ ],
+ "tensions": [
+  {
+   "a": [
+    "USA"
+   ],
+   "b": [
+    "CHN"
+   ],
+   "title": {
+    "uz": "Savdo va texnologiya",
+    "en": "Trade and technology",
+    "ru": "Торговля и технологии",
+    "zh": "贸易与技术",
+    "ko": "무역과 기술",
+    "es": "Comercio y tecnología"
+   },
+   "why": {
+    "uz": "AQSh savdoda muvozanat va o'zaro tenglikni talab qilmoqda.",
+    "en": "The US seeks balance and reciprocity in trade.",
+    "ru": "США требуют баланса и взаимности в торговле.",
+    "zh": "美国要求贸易平衡与对等。",
+    "ko": "미국은 무역의 균형과 상호주의를 요구.",
+    "es": "EE. UU. exige equilibrio y reciprocidad comercial."
+   },
+   "measures": [
+    {
+     "uz": "AQSh: Section 301 bojlari",
+     "en": "US: Section 301 tariffs",
+     "ru": "США: пошлины по разделу 301",
+     "zh": "美国：301条款关税",
+     "ko": "미국: 301조 관세",
+     "es": "EE. UU.: aranceles de la Sección 301"
+    },
+    {
+     "uz": "2026-iyun: AQSh ikki tomonlama savdo mexanizmi bo'yicha fikr so'radi",
+     "en": "June 2026: US sought comment on a bilateral trade mechanism",
+     "ru": "Июнь 2026: США запросили мнения о двустороннем торговом механизме",
+     "zh": "2026年6月：美方就双边贸易机制征求意见",
+     "ko": "2026년 6월: 미국, 양자 무역 메커니즘 의견 수렴",
+     "es": "Junio 2026: EE. UU. abrió consulta sobre un mecanismo bilateral"
+    },
+    {
+     "uz": "2026-dekabr: savdo murosasi 2027-yil 10-iyulgacha uzaytirildi (manba matbuot: CNBC)",
+     "en": "December 2026: trade truce extended to 10 July 2027 (press source: CNBC)",
+     "ru": "Декабрь 2026: торговое перемирие продлено до 10 июля 2027 (источник — СМИ: CNBC)",
+     "zh": "2026年12月：贸易休战延至2027年7月10日（媒体来源：CNBC）",
+     "ko": "2026년 12월: 무역 휴전 2027년 7월 10일까지 연장 (언론 출처: CNBC)",
+     "es": "Diciembre 2026: tregua comercial hasta el 10 de julio de 2027 (prensa: CNBC)"
+    }
+   ],
+   "src": [
+    [
+     "USTR",
+     "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/june/ustr-seeks-public-comment-scope-and-operation-mechanism-promote-balanced-and-reciprocal-trade-china"
+    ],
+    [
+     "CNBC (matbuot)",
+     "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    ]
+   ]
+  },
+  {
+   "a": [
+    "EU"
+   ],
+   "b": [
+    "RUS"
+   ],
+   "title": {
+    "uz": "Sanksiyalar",
+    "en": "Sanctions",
+    "ru": "Санкции",
+    "zh": "制裁",
+    "ko": "제재",
+    "es": "Sanciones"
+   },
+   "why": {
+    "uz": "YeIga ko'ra: Rossiyaning Ukrainaga qarshi urushi.",
+    "en": "According to the EU: Russia's war against Ukraine.",
+    "ru": "По позиции ЕС: война России против Украины.",
+    "zh": "欧盟称：俄罗斯对乌克兰的战争。",
+    "ko": "EU에 따르면: 러시아의 우크라이나 전쟁.",
+    "es": "Según la UE: la guerra de Rusia contra Ucrania."
+   },
+   "measures": [
+    {
+     "uz": "2026-23-aprel: YeIning 20-sanksiya paketi",
+     "en": "23 April 2026: EU's 20th sanctions package",
+     "ru": "23 апреля 2026: 20-й пакет санкций ЕС",
+     "zh": "2026年4月23日：欧盟第20轮制裁",
+     "ko": "2026년 4월 23일: EU 제20차 제재",
+     "es": "23 de abril de 2026: 20.º paquete de sanciones de la UE"
+    },
+    {
+     "uz": "2026-23-iyul: 21-paket (energetika, moliya, kripto)",
+     "en": "23 July 2026: 21st package (energy, finance, crypto)",
+     "ru": "23 июля 2026: 21-й пакет (энергетика, финансы, крипто)",
+     "zh": "2026年7月23日：第21轮（能源、金融、加密资产）",
+     "ko": "2026년 7월 23일: 제21차 (에너지·금융·가상자산)",
+     "es": "23 de julio de 2026: 21.º paquete (energía, finanzas, cripto)"
+    }
+   ],
+   "src": [
+    [
+     "EEAS, 20-paket",
+     "https://www.eeas.europa.eu/eeas/russian-energy-revenues-trade-crypto-and-military-industries-targeted-20th-round-eu-sanctions_en"
+    ],
+    [
+     "EEAS, 21-paket",
+     "https://www.eeas.europa.eu/delegations/ukraine/21st-package-sanctions-eu-hits-russian-energy-financial-services-and-crypto-hard_en"
+    ]
+   ]
+  },
+  {
+   "a": [
+    "CHN"
+   ],
+   "b": [
+    "IND"
+   ],
+   "title": {
+    "uz": "JST nizolari",
+    "en": "WTO disputes",
+    "ru": "Споры в ВТО",
+    "zh": "世贸争端",
+    "ko": "WTO 분쟁",
+    "es": "Disputas en la OMC"
+   },
+   "why": {
+    "uz": "Xitoyga ko'ra: Hindiston rag'batlari va bojlari Xitoy tovarlarini kamsitadi. Hindiston: choralar JST qoidalariga mos.",
+    "en": "China: India's incentives and tariffs discriminate against Chinese goods. India: the measures comply with WTO rules.",
+    "ru": "Китай: стимулы и пошлины Индии дискриминируют китайские товары. Индия: меры соответствуют правилам ВТО.",
+    "zh": "中方称印度的激励与关税歧视中国产品；印方称措施符合世贸规则。",
+    "ko": "중국: 인도의 인센티브와 관세가 중국 상품을 차별. 인도: WTO 규정에 부합.",
+    "es": "China: los incentivos y aranceles indios discriminan sus bienes. India: cumplen las normas de la OMC."
+   },
+   "measures": [
+    {
+     "uz": "Avto va elektromobil rag'batlari bo'yicha panel so'rovi",
+     "en": "Panel request on auto and EV incentives",
+     "ru": "Запрос панели по стимулам для авто и электромобилей",
+     "zh": "就汽车及电动车激励请求设立专家组",
+     "ko": "자동차·전기차 인센티브 패널 요청",
+     "es": "Solicitud de grupo especial sobre incentivos a vehículos"
+    },
+    {
+     "uz": "Quyosh panellari va IT tovarlari bo'yicha panel tuzildi (2026-iyun)",
+     "en": "Panel established on solar and IT goods (June 2026)",
+     "ru": "Создана панель по солнечным и ИТ-товарам (июнь 2026)",
+     "zh": "就光伏与信息技术产品设立专家组（2026年6月）",
+     "ko": "태양광·IT 제품 패널 설치 (2026년 6월)",
+     "es": "Grupo especial sobre bienes solares e informáticos (junio 2026)"
+    }
+   ],
+   "src": [
+    [
+     "JST, 2026-fevral",
+     "https://www.wto.org/english/news_e/news26_e/dsb_24feb26_294_e.htm"
+    ],
+    [
+     "JST, 2026-iyun",
+     "https://www.wto.org/english/news_e/news26_e/dsb_23jun26_426_e.htm"
+    ]
+   ]
+  },
+  {
+   "a": [
+    "EU"
+   ],
+   "b": [
+    "CHN"
+   ],
+   "title": {
+    "uz": "Elektromobil bojlari va patentlar",
+    "en": "EV duties and patents",
+    "ru": "Пошлины на электромобили и патенты",
+    "zh": "电动车关税与专利",
+    "ko": "전기차 관세와 특허",
+    "es": "Aranceles a vehículos eléctricos y patentes"
+   },
+   "why": {
+    "uz": "YeI Xitoy subsidiyalariga qarshi boj qo'ydi; Xitoy buni JSTda e'tiroz ostiga olgan. YeI esa Xitoy patent choralaridan shikoyat qilgan.",
+    "en": "The EU imposed anti-subsidy duties, which China challenged at the WTO. The EU complained about Chinese patent measures.",
+    "ru": "ЕС ввёл антисубсидионные пошлины, Китай оспорил их в ВТО. ЕС жалуется на патентные меры Китая.",
+    "zh": "欧盟加征反补贴税，中方诉诸世贸；欧盟则就中国专利措施提出申诉。",
+    "ko": "EU의 상계관세를 중국이 WTO에 제소. EU는 중국의 특허 조치를 제소.",
+    "es": "La UE impuso derechos compensatorios que China impugnó en la OMC; la UE reclamó por medidas chinas sobre patentes."
+   },
+   "measures": [
+    {
+     "uz": "YeI: Xitoy elektromobillariga kompensatsion boj",
+     "en": "EU: countervailing duties on Chinese EVs",
+     "ru": "ЕС: компенсационные пошлины на китайские электромобили",
+     "zh": "欧盟：对华电动车反补贴税",
+     "ko": "EU: 중국 전기차 상계관세",
+     "es": "UE: derechos compensatorios a eléctricos chinos"
+    },
+    {
+     "uz": "Xitoy: JSTda DS630 ishi",
+     "en": "China: WTO case DS630",
+     "ru": "Китай: дело ВТО DS630",
+     "zh": "中国：世贸案件DS630",
+     "ko": "중국: WTO DS630",
+     "es": "China: caso DS630 en la OMC"
+    },
+    {
+     "uz": "YeI: JSTda DS632 ishi",
+     "en": "EU: WTO case DS632",
+     "ru": "ЕС: дело ВТО DS632",
+     "zh": "欧盟：世贸案件DS632",
+     "ko": "EU: WTO DS632",
+     "es": "UE: caso DS632 en la OMC"
+    }
+   ],
+   "src": [
+    [
+     "JST DS630",
+     "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds630_e.htm"
+    ],
+    [
+     "JST DS632",
+     "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds632_e.htm"
+    ]
+   ]
+  },
+  {
+   "a": [
+    "EU"
+   ],
+   "b": [
+    "IDN"
+   ],
+   "title": {
+    "uz": "Palma yog'i",
+    "en": "Palm oil",
+    "ru": "Пальмовое масло",
+    "zh": "棕榈油",
+    "ko": "팜유",
+    "es": "Aceite de palma"
+   },
+   "why": {
+    "uz": "Indoneziya YeIning palma yog'i bioyoqilg'isiga oid choralaridan norozi.",
+    "en": "Indonesia objects to EU measures on palm-oil biofuels.",
+    "ru": "Индонезия возражает против мер ЕС по биотопливу из пальмового масла.",
+    "zh": "印尼反对欧盟针对棕榈油生物燃料的措施。",
+    "ko": "인도네시아는 EU의 팜유 바이오연료 조치에 반발.",
+    "es": "Indonesia objeta las medidas de la UE sobre biocombustibles de palma."
+   },
+   "measures": [
+    {
+     "uz": "JSTda DS593 ishi",
+     "en": "WTO case DS593",
+     "ru": "Дело ВТО DS593",
+     "zh": "世贸案件DS593",
+     "ko": "WTO DS593",
+     "es": "Caso DS593 en la OMC"
+    },
+    {
+     "uz": "2026-mart: Indoneziya javob choralari uchun ruxsat so'radi",
+     "en": "March 2026: Indonesia sought authorisation to retaliate",
+     "ru": "Март 2026: Индонезия запросила разрешение на ответные меры",
+     "zh": "2026年3月：印尼请求授权报复",
+     "ko": "2026년 3월: 인도네시아, 보복조치 승인 요청",
+     "es": "Marzo 2026: Indonesia pidió autorización para tomar represalias"
+    }
+   ],
+   "src": [
+    [
+     "EEAS",
+     "https://www.eeas.europa.eu/delegations/world-trade-organization-wto/eu-statements-delivered-special-dsb-meeting-19-march-2026_en"
+    ]
+   ]
+  }
+ ]
+}
