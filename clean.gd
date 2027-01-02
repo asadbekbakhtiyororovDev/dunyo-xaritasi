@@ -12,3 +12,8 @@ func scrub(data: Variant) -> void:
 			if r is Dictionary and r.get("value") != null and r.get("indicator") is Dictionary:
 				if str(r.indicator.get("id")).begins_with("GC.DOD") and str(r.indicator.id).ends_with("ZS") and float(r.value) > 1000.0:
 					r.value = null
+
+# Reyting va qatlamlarda faqat so'nggi 3 yil
+func paint(code: String, rows: Array) -> void:
+	var limit: int = Time.get_date_dict_from_system().year - 3
+	super(code, rows.filter(func(r): return int(r.date) >= limit))
