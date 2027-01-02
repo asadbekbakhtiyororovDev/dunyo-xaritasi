@@ -30,6 +30,11 @@ jobs:
           else
             git worktree add --detach out && cd out && git checkout -q --orphan data && git rm -qrf .
           fi
+      - run: python3 tools/military.py
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          PUBLISH: "1"
       - run: python3 tools/collect.py
         env:
           PUBLISH: "1"
