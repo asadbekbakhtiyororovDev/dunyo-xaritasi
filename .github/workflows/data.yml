@@ -35,6 +35,11 @@ jobs:
         timeout-minutes: 30
         env:
           PUBLISH: "1"
+      - run: python3 tools/models.py
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          PUBLISH: "1"
       - run: python3 tools/collect.py
         env:
           PUBLISH: "1"
