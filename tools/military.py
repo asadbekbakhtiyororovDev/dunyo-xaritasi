@@ -24,6 +24,10 @@ for f in glob.glob("countries_*.json"):
     for c in json.load(open(f, encoding="utf-8")):
         names[norm(c["name"]["en"])] = c["iso"]
 names.update(ALIAS)
+names.update({"china": "CHN", "rep of korea": "KOR", "dem peoples rep of korea": "PRK", "czechia": "CZE",
+              "cote divoire": "CIV", "dem rep of the congo": "COD", "congo": "COG", "rep of moldova": "MDA",
+              "lao peoples dem rep": "LAO", "dominican rep": "DOM", "central african rep": "CAF",
+              "brunei darussalam": "BRN", "gambia": "GMB"})
 
 
 def iso(name):
@@ -75,7 +79,7 @@ def items(html):
         for i in range(len(r) - 2):
             cat = next((v for k, v in CATS.items() if k in r[i].lower()), None)
             n = r[i + 1].replace(",", "")
-            if cat and n.isdigit() and r[i + 2]:
+            if cat and n.isdigit() and r[i + 2] and r[i + 2].upper() != "TOTAL":
                 result.append([cat, int(n), r[i + 2][:120]])
                 break
     return result
