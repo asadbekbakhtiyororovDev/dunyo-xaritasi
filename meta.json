@@ -1,1 +1,1 @@
-{"collected":"2027-01-02","ok":{"portwatch":16,"worldbank":177,"debt":108},"errors":{"debt":[69,"Expecting value: line 1 column 1 (char 0)"]},"portwatch_size":[180,28],"stage":"worldbank"}
+{"collected":"2027-01-02","ok":{"portwatch":16,"worldbank":177,"debt":108,"comtrade":76},"errors":{"debt":[69,"Expecting value: line 1 column 1 (char 0)"]},"portwatch_size":[180,28],"stage":"comtrade 12"}
